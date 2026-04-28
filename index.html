@@ -2,9 +2,10 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>WATCH VIDEO</title>
+<title>MMG</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -15,38 +16,29 @@
 }
 
 body{
-  font-family: Arial, sans-serif;
+  font-family: 'Poppins', sans-serif;
   min-height:100vh;
   display:flex;
   justify-content:center;
   align-items:center;
 
-  background: linear-gradient(135deg, #1a0000, #4b0000, #8b0000);
-  background-size: 200% 200%;
-  animation: bgMove 6s ease infinite;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
 
   padding:15px;
 }
-
-@keyframes bgMove{
-  0%{background-position:0% 50%;}
-  50%{background-position:100% 50%;}
-  100%{background-position:0% 50%;}
-}
-
 .container{
   width:100%;
   max-width:360px;
-  background: rgba(255,255,255,0.08);
-  padding:28px 22px;
+
+  background:rgba(255,255,255,0.12);
+  padding:30px 22px;
   border-radius:18px;
 
-  box-shadow:0 20px 50px rgba(0,0,0,0.6);
-
   text-align:center;
-  backdrop-filter:blur(12px);
+  backdrop-filter: blur(12px);
+  border:1px solid rgba(255,255,255,0.2);
 
-  border:1px solid rgba(255,255,255,0.15);
+  box-shadow:0 15px 40px rgba(0,0,0,0.25);
 }
 .download-btn{
   display:block;
@@ -56,25 +48,30 @@ body{
   text-decoration:none;
 
   font-size:16px;
-  font-weight:bold;
-  letter-spacing:1px;
-  color:#fff;
-  background: linear-gradient(135deg, #ff0000, #ff4d4d, #b30000);
-  border-radius:12px;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
 
+  color:#fff;
+
+  background: linear-gradient(135deg, #ff6ec4, #ff9a9e);
+
+  border-radius:12px;
   position:relative;
   overflow:hidden;
 
   transition:all .3s ease;
-
-  box-shadow:0 0 15px rgba(255,0,0,0.6);
+  text-shadow:
+    0 2px 6px rgba(0,0,0,0.3),
+    0 0 6px rgba(255,255,255,0.4),
+    0 0 12px rgba(255,110,196,0.5);
 }
 .download-btn:hover{
-  transform:translateY(-3px) scale(1.02);
-  box-shadow:0 0 25px rgba(255,0,0,0.9);
+  transform:translateY(-3px);
+  box-shadow:0 0 30px rgba(255,110,196,0.6);
 }
 .download-btn:active{
-  transform:scale(0.95);
+  transform:scale(0.96);
 }
 .download-btn::before{
   content:"";
@@ -87,13 +84,12 @@ body{
   background:linear-gradient(
     120deg,
     transparent,
-    rgba(255,255,255,.6),
+    rgba(255,255,255,.7),
     transparent
   );
 
-  animation:glow 2s infinite;
+  animation:shine 2.5s infinite;
 }
-
 .arrow-left,
 .arrow-right{
   position:absolute;
@@ -101,8 +97,6 @@ body{
   transform:translateY(-50%);
   font-size:18px;
   opacity:.8;
-
-  color:#fff;
 
   animation:arrow 1.2s infinite ease-in-out;
 }
@@ -115,8 +109,7 @@ body{
   right:15px;
   animation-delay:.6s;
 }
-
-@keyframes glow{
+@keyframes shine{
   0%{left:-100%;}
   100%{left:100%;}
 }
@@ -135,15 +128,14 @@ body{
     transform:translateY(-50%) scale(.8);
   }
 }
-
 @media(max-width:480px){
 
   .container{
-    padding:22px 18px;
+    padding:25px 18px;
   }
 
   .download-btn{
-    font-size:15px;
+    font-size:14px;
     padding:14px;
   }
 
@@ -160,7 +152,7 @@ body{
 
     <span class="arrow-left">▶</span>
 
-    PLAY VIDEO
+    WATCH NOW
 
     <span class="arrow-right">◀</span>
 
